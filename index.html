@@ -1,29 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Document</title>
+    <title>calculatrice IMC</title>
 </head>
 <body>
     <header>
-        <h1>Addition</h1>
+        <h1>
+            calculatrice IMC
+        </h1>
     </header>
     <main>
         <section>
             <form>
                 <div>
-                    <label for="nmbOne">Premier chiffre</label>
-                    <input type="number" id="nmbOne" value=10>
+                    <label for="size">Taille</label>
+                    <input type="number" step="0.1" id="size">
                 </div>
                  <div>
-                    <label for="nmbTwo">second chiffre</label>
-                    <input type="number" id="nmbTwo">
+                    <label for="weight">Poid</label>
+                    <input type="number" id="weight">
                 </div>
-                <button onclick="addition()" type="button">Valider</button>
             </form>
-            <p id="result">resultat : </p>
+               <button onclick="imc()">Valider</button>
+               <div id="resultat">
+
+               </div>
+               <div id="observation">
+
+               </div>
         </section>
     </main>
 
